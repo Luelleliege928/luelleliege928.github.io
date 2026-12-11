@@ -33,13 +33,13 @@ Edition: 111 chapters, 230,150 words (22,774 in the author's own chapters), 28 c
 | 2 | Dragon in the Field | 见龙在田 | 112–222 | **Read free:** [https://akirasaroai.github.io/book-2/](https://akirasaroai.github.io/book-2/) · [EPUB + PDF free](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-2) |
 | 3 | Walking the Water | 走水 | 223–333 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-3/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-3) |
 | 4 | The Horn of the Storm | 风暴之角 | 334–444 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-4/) · [buy](https://akirasaro.gumroad.com/l/9-dragon-war-god-book-4) |
-| 5 | The Frozen Moon | 冻月 | 445–555 | Being written |
-| 6 | Wings over the Boundless Sea | 溟海之翼 | 556–666 | Planned |
+| 5 | The Frozen Moon | 冻月 | 445–555 | $2.99 on Gumroad · [free sample](https://akirasaroai.github.io/book-5/) |
+| 6 | Wings over the Boundless Sea | 溟海之翼 | 556–666 | Being written |
 | 7 | The Pearl and the Sword | 珠与剑 | 667–777 | Planned |
 | 8 | The Dotted Eye | 点睛 | 778–888 | Planned |
 | 9 | Nine Dragons, No Crown | 群龙无首 | 889–999 | Planned |
 
-Saga progress: **444 of 999 chapters published (44.4%)**. New books are added as they are finished.
+Saga progress: **555 of 999 chapters published (55.6%)**. New books are added as they are finished.
 
 ## What's on the site
 
